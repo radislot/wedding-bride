@@ -172,3 +172,6 @@ html.locked { overflow: hidden; }
 }
 /* opening screen: the watercolour Ganesha sits inside the arch */
 .niche .deva { width: 74%; height: auto; margin-top: 16%; mix-blend-mode: normal; filter: drop-shadow(0 10px 14px #1c275033); }
+/* Mameru: the whole picture on the left, card beside it; on phones the gifts fill the top */
+@media (min-width: 810px) { .scene.mameru { background: var(--navy); } .scene.mameru .bg { width: 74%; object-position: 50% 80%; -webkit-mask: linear-gradient(90deg, #000 72%, #0000); mask: linear-gradient(90deg, #000 72%, #0000); } .scene.mameru .txt { justify-self: end; } }
+@media (max-width: 809px) { .scene.mameru { --pic: 64svh; } .scene.mameru .txt { margin-bottom: 9svh; } .scene.mameru .bg { object-position: 50% 100%; } }

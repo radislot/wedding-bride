@@ -24,7 +24,7 @@ function Title({ eyebrow, children, sub }) {
 }
 
 function saveDate() {
-  const body = EVENTS.map((e) => `${e.time} ${e.name}`).join("\\n");
+  const body = EVENTS.map((e) => [e.time, e.name].filter(Boolean).join(" ")).join("\\n");
   const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Aditya Vidhi//Wedding//EN", "BEGIN:VEVENT", "UID:aditya-vidhi-20270207", "DTSTAMP:20261218T000000Z", "DTSTART:20270207T123000Z", "SUMMARY:Aditya & Vidhi: Hast Melap", "LOCATION:Maneklal Smruti Hall\\, Radhaswami Road\\, Ranip\\, Ahmedabad", `DESCRIPTION:${body}`, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
   const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" })); a.download = "aditya-vidhi-wedding.ics"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }

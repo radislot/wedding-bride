@@ -7,9 +7,11 @@ export const HALL = { name: "Maneklal Smruti Hall, Ranip", full: "Radhaswami Roa
 
 export const EVENTS = [
   { name: "Ganesh Sthapana", time: "8:00 AM", line: "Every beginning belongs to Ganesha. We welcome him home first, and ask him to clear the path.", at: HOME, art: "ganesh", bg: "lotus" },
-  { name: "Mandap Muhurt", time: "8:30 AM", line: "The mandap is raised and blessed: four pillars, one roof, and a great many marigolds.", at: HOME, art: "kalash", bg: "haveli" },
+  { name: "Mandap Muhurt", time: "8:30 AM", line: "The mandap is raised and blessed: four pillars, one roof, and a great many marigolds.", at: HOME, art: "kalash", bg: "haveli", flip: true },
+  // Mameru: add time: "…" and at: HOME (or HALL) here once fixed; the date, place and directions then appear by themselves
+  { name: "Mameru", line: "Mama arrives with the panetar, jewellery, sweets and a heart full of blessings.", art: "mameru", bg: "mameru" },
   { name: "Jaan Prasthan", time: "3:00 PM", line: "The groom sets out with family, friends and the dhol. Dancing is expected.", at: HOME, to: HALL.name, art: "elephant", bg: "lake" },
-  { name: "Hast Melap", time: "6:00 PM", line: "The antarpat is lowered, two hands are joined, and a new life begins.", at: HALL, art: "hands", bg: "night" },
+  { name: "Hast Melap", time: "6:00 PM", line: "The antarpat is lowered, two hands are joined, and a new life begins.", at: HALL, art: "hands", bg: "night", flip: true },
 ];
 
 export const COUPLE = [

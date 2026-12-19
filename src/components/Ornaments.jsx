@@ -13,7 +13,7 @@ export const Arch = () => <Svg className="arch" box="0 -6 200 266" d={["M8 258V1
 export const Spark = () => <svg className="spark" viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0C5.400 3 7 4.600 10 5C7 5.400 5.400 7 5 10C4.600 7 3 5.400 0 5C3 4.600 4.600 3 5 0Z" /></svg>;
 
 /** Picture with a portrait crop for phones where one exists. */
-const CROPS = ["lake", "haveli", "night", "palace"];
+const CROPS = ["lake", "haveli", "night", "palace", "mameru"];
 export const Img = ({ f, m = f, ...p }) => <picture>{(CROPS.includes(f) || m !== f) && <source media="(max-width: 809px)" srcSet={`/art/${m}-m.webp`} />}<img src={`/art/${f}.webp`} alt="" loading="lazy" {...p} /></picture>;
 /** Flower border: one wide picture on large screens, corner pieces on phones. */
 const NONE = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==";
