@@ -33,7 +33,7 @@ export default function Gate() {
   return (
     <div ref={gate} className={`gate ${phase}`} role="dialog" aria-label="Shri Ganesh">
       <i className="half l" /><i className="half r" />
-      <div className="gate-in seen"><div className="niche"><Frame /><img className="deva" src="/art/ganesha-lotus.jpg" alt="Shri Ganesh seated on a lotus" fetchPriority="high" draggable="false" /></div>
+      <div className="gate-in seen"><div className="niche"><Frame /><img className="deva" src="/art/ganesha.webp" alt="Shri Ganesh, seated, in an orange dhoti and golden crown" width="1075" height="1400" fetchPriority="high" draggable="false" /></div>
         <p className="shlok" lang="sa">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br />निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p>
         <div className="slide" ref={track} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
           <i className="thread" /><span className="hint" aria-hidden="true">Slide to open</span><Lotus />

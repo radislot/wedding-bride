@@ -17,5 +17,5 @@ Same design as the groom's site, in Ahmedabad-by-night pictures and colours.
 - `palace`, `haveli`, `lake`, `night`, `mandap`, `diya`, `car`, `lotus`, `flowers` (plus the `-m` phone crops, the `bloom` corners and the site icon, all cut from them): "Ahmedabad Heritage by Night" set supplied by Aditya
 - `ganesh`, `kalash`, `elephant`, `hands`: Openclipart nos. 1009, 352640, 350943, 349974, public domain; elephant recoloured
 - `seal.webp`: https://second-software-857182.framer.app/ (no licence stated there; get the owner's permission before sharing the site publicly)
-- `ganesha-lotus.jpg`: supplied by Aditya; looks like a watermarked Pngtree preview, replace with the licensed download before sharing publicly
+- `ganesha.webp` (opening screen): "watercolor-ganesh-isolated" (10536627), supplied by Aditya; check the terms of the site it was downloaded from
 - `couple-groom-first.webp`: from a picture Aditya supplied; check its source allows use before sharing publicly

@@ -170,3 +170,5 @@ html.locked { overflow: hidden; }
 @media (max-width: 809px) and (max-height: 700px) { /* small phones: trim the cards so the picture has room */
   .save .flora .bl.b { bottom: -15svh; } .scratch .sub { display: none; } .scratch .btn { padding-block: 9px; } .card svg.draw, .paper .arch { display: none; } .card > div { padding: 18px 14px; } .card h2 { margin: 8px 0; } .small { margin: 6px 0 12px; } .paper { padding-top: 20px; } .cta { margin-top: 12px; padding: 12px; } .end { --pic: 42svh; } .end .shade { inset: 26svh 0 0; }
 }
+/* opening screen: the watercolour Ganesha sits inside the arch */
+.niche .deva { width: 74%; height: auto; margin-top: 16%; mix-blend-mode: normal; filter: drop-shadow(0 10px 14px #1c275033); }
