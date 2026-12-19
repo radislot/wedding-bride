@@ -6,7 +6,7 @@ export default function Scenes() {
   return (
     <section className="scenes" id="celebrations" aria-label="Wedding festivities">{EVENTS.map((e, i) => (
       <article key={e.name} className={`scene see ${e.art} ${i % 2 ? "flip" : ""}`}>
-        {e.bg !== "lotus" && <Img className="bg" f={e.bg} />}
+        {e.bg !== "lotus" && <Img className="bg" f={e.bg} m={e.art === "kalash" ? "mandap" : e.bg} />}
         <div className="art" aria-hidden="true">
           {e.art === "ganesh" ? <i className="ink" /> : e.art === "hands" ? <><i className="hand l" /><i className="hand r" /></> : e.art !== "kalash" && <img src={`/art/${e.art}.webp`} alt="" />}
         </div>

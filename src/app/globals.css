@@ -155,4 +155,18 @@ html.locked { overflow: hidden; }
 .hero .shade { inset: 48% 0 0; background: linear-gradient(#0a123000, #0a123080 50%, #0a1230d9); } .end .shade { inset: 25% 0 0; background: linear-gradient(#0a123000, #0a1230d9 35%, #0a1230f2); }
 .hero .flora .wide { -webkit-mask: linear-gradient(#000 45%, #0000 62%); mask: linear-gradient(#000 45%, #0000 62%); } .hero .bl.b, .foot { display: none !important; }
 @media (max-width: 809px) { .save .flora .bl.b { bottom: -9svh; } }
-@media (max-width: 809px) and (max-height: 700px) { .save .flora .bl.b { bottom: -15svh; } }
+
+/* Phones: every painting is a sharp band around its landmark, never blown up to the full height; words and cards sit clear of it */
+@media (max-width: 809px) {
+  .scene, .venue, .rsvp, .end, .scratch { --pic: 52svh; background-color: var(--navy); }
+  .scene .bg, .venue .layer, .rsvp .layer, .end .layer { inset: 0 0 auto; height: var(--pic); -webkit-mask: linear-gradient(#000 86%, #0000); mask: linear-gradient(#000 86%, #0000); } .scene .bg { width: 100%; object-position: 50% 60%; } .layer img { object-position: 50% 60%; }
+  .scene.elephant .bg { object-position: 30% 100%; } .scene.seen .bg, .scene .bg { scale: 1; }
+  .hero .sky { inset: auto 0 0; height: 47svh; -webkit-mask: linear-gradient(#0000, #000 14%); mask: linear-gradient(#0000, #000 14%); } .hero .sky img { object-position: 45% 100%; } .hero { background: linear-gradient(#020d3a, #061650 55%, #0d1d52); } .hero .shade { display: none; } .hero-text { inset: 17svh 14px auto; }
+  .scratch { background: linear-gradient(#0f1b4000 70%, var(--navy)) 0 0 / 100% 53vw no-repeat, url(/art/river-m.webp) 50% 0 / 100% auto no-repeat, var(--navy); align-content: start; gap: 2.2svh; padding: calc(53vw + 1svh) 16px 2svh; } .sc-text h2 { font-size: min(26px, 3.6svh); margin-top: 8px; } .foil { width: min(270px, 66vw, 29svh); padding: 10px; } .foil canvas { inset: 10px; width: calc(100% - 20px); height: calc(100% - 20px); } .nm, .nm b { font-size: min(42px, 5.4svh); } .foil-in { gap: 1.1svh; }
+  .scene .art { min-height: 0; } .scene.elephant .art img { width: 46%; height: 42%; margin: 0 4% 0 auto; } .scene.hands .hand { width: 46%; height: 46%; margin: 0 5% 0 auto; } .scene.hands .hand { filter: none; }
+  .venue { align-content: end; padding: 0 16px 4svh; } .rsvp { --pic: 52vw; align-content: start; padding: 46vw 16px 3svh; } .rsvp .layer img { object-position: 30% 100%; }
+  .end { --pic: 50svh; } .end .shade { inset: 34svh 0 0; background: linear-gradient(#0f1b4000, var(--navy) 16svh); } .end .row { margin-top: 2svh; gap: 4px; }
+}
+@media (max-width: 809px) and (max-height: 700px) { /* small phones: trim the cards so the picture has room */
+  .save .flora .bl.b { bottom: -15svh; } .scratch .sub { display: none; } .scratch .btn { padding-block: 9px; } .card svg.draw, .paper .arch { display: none; } .card > div { padding: 18px 14px; } .card h2 { margin: 8px 0; } .small { margin: 6px 0 12px; } .paper { padding-top: 20px; } .cta { margin-top: 12px; padding: 12px; } .end { --pic: 42svh; } .end .shade { inset: 26svh 0 0; }
+}

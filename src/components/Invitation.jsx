@@ -118,7 +118,7 @@ export default function Invitation() {
         </section>
 
         <section className="rsvp" id="rsvp">
-          <div className="layer" data-p="0.12"><Img f="lake" /></div>
+          <div className="layer" data-p="0.12"><Img f="lake" m="river" /></div>
           <div className="paper see"><Arch /><p className="eyebrow">RSVP</p><h2>Please confirm your attendance</h2><p className="sub">We cannot wait to celebrate with you. Give us a call, and we’ll save you a seat.</p>
             <div className="cta"><div><h3>7 February 2027</h3><button onClick={saveDate}>Add to calendar</button></div><Btn href={CALL}>Call to RSVP</Btn></div></div>
         </section>

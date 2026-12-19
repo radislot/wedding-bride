@@ -14,7 +14,7 @@ export const Spark = () => <svg className="spark" viewBox="0 0 10 10" aria-hidde
 
 /** Picture with a portrait crop for phones where one exists. */
 const CROPS = ["lake", "haveli", "night", "palace"];
-export const Img = ({ f, ...p }) => <picture>{CROPS.includes(f) && <source media="(max-width: 600px)" srcSet={`/art/${f}-m.webp`} />}<img src={`/art/${f}.webp`} alt="" loading="lazy" {...p} /></picture>;
+export const Img = ({ f, m = f, ...p }) => <picture>{(CROPS.includes(f) || m !== f) && <source media="(max-width: 809px)" srcSet={`/art/${m}-m.webp`} />}<img src={`/art/${f}.webp`} alt="" loading="lazy" {...p} /></picture>;
 /** Flower border: one wide picture on large screens, corner pieces on phones. */
 const NONE = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==";
 export const Flowers = (p) => <div className="flora"><picture><source media="(max-width: 809px)" srcSet={NONE} /><img className="wide" src="/art/flowers.webp" alt="" {...p} /></picture>{["l", "r", "b"].map((k) => <picture key={k}><source media="(min-width: 810px)" srcSet={NONE} /><img className={`bl ${k}`} src={`/art/bloom-${k}.webp`} alt="" {...p} /></picture>)}</div>;
